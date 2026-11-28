@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-03-25T05:50:00-07:00",
-    "last_updated": "2026-11-28T12:44:59.760254-08:00",
+    "last_updated": "2026-11-28T12:50:25.361835-08:00",
     "season": "Regular Season 2026"
   },
   "totals": {
@@ -20,8 +20,8 @@
     "false_negatives": 90
   },
   "workflow_runs": {
-    "total_runs": 36187,
-    "successful_runs": 19645,
+    "total_runs": 36188,
+    "successful_runs": 19646,
     "failed_runs": 0,
     "skipped_runs": 16542
   },
